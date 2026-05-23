@@ -1,0 +1,32 @@
+{
+  "bannerTitulo": "Welcome to the PDDC Store",
+  "bannerDescripcion": "Buy tickets or exclusive experiences",
+  "buscarPlaceholder": "Search product...",
+  "todasCategorias": "All categories",
+  "categorias": {
+    "Fiestas": "Parties",
+    "Conciertos": "Concerts",
+    "Bares, Restaurantes o Hosteleria": "Bars / Restaurants",
+    "Otros": "Others"
+  },
+  "comprarBtn": "Buy",
+  "compraExitosa": "You bought: {titulo}!",
+  "confirmarEscaneo": "Confirm Scan",
+  "mensajeTrasEscaneo": "✅ You bought: {titulo}! Access to confirm the purchase with code: {codigo}",
+  "irAConfirmar": "Go to confirm",
+  "puntos": "points",
+  "productos": {
+    "E7933E990A85": {
+      "titulo": "Rock Concert Ticket",
+      "descripcion": "Ticket for the 2026 rock concert"
+    },
+    "PROD002": {
+      "titulo": "Electronic Party Ticket",
+      "descripcion": "VIP ticket for electronic party"
+    },
+    "PROD003": {
+      "titulo": "Gourmet Restaurant Dinner",
+      "descripcion": "3-course gourmet dining experience"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "titulo": "Justificar Compra",
+  "subtitulo": "Introduce el código de producto de tu compra para justificarla.",
+  "placeholderCodigo": "Código del producto",
+  "botonJustificar": "Justificar",
+  "compraJustificada": "Compra justificada correctamente ✅, se te informará por email.",
+  "error": "Error",
+  "errorGeneral": "Error al justificar la compra"
+}

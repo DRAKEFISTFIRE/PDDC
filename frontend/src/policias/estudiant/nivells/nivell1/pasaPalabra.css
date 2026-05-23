@@ -1,0 +1,321 @@
+/* ============================
+   OVERLAY
+============================ */
+
+.pasapalabra-container {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+z-index: 5000;
+position: fixed;
+
+}
+
+
+/* ============================
+   CAJA PRINCIPAL
+============================ */
+
+.pasapalabra-box {
+
+display: flex;
+
+gap: 50px;
+
+padding: 40px;
+
+border-radius: 20px;
+
+background:
+
+linear-gradient(
+145deg,
+rgba(30,41,59,0.95),
+rgba(2,6,23,0.95)
+);
+
+box-shadow:
+
+0 0 40px rgba(0,0,0,0.8);
+width: 920px;
+
+}
+
+
+/* ============================
+   ROSCO
+============================ */
+
+.rosco {
+
+position: relative;
+
+width: 320px;
+height: 320px;
+
+}
+/* PASADA (PASAPALABRA) */
+
+.pasada {
+
+background: #facc15;
+
+box-shadow: 0 0 15px #facc15;
+
+color: #1e293b;
+
+}
+
+/* LETRAS */
+
+.rosco-letra {
+
+position: absolute;
+
+width: 42px;
+height: 42px;
+margin-top: 210px;
+left: 210px;
+border-radius: 50%;
+
+display: flex;
+
+justify-content: center;
+align-items: center;
+
+font-weight: bold;
+
+font-size: 16px;
+
+cursor: pointer;
+
+transition: 0.25s;
+
+border: 2px solid rgba(255,255,255,0.2);
+
+}
+
+
+/* PENDIENTE */
+
+.pendiente {
+
+background: #38bdf8;
+
+}
+
+
+/* ACTIVA */
+
+.activa {
+
+background: #38bdf8;
+
+transform: scale(1.2);
+
+box-shadow: 0 0 15px #38bdf8;
+
+}
+
+
+/* CORRECTA */
+
+.correcta {
+
+background: #22c55e;
+
+box-shadow: 0 0 15px #22c55e;
+
+}
+
+
+/* INCORRECTA */
+
+.incorrecta {
+
+background: #ef4444;
+
+box-shadow: 0 0 15px #ef4444;
+
+}
+
+
+/* ============================
+   PANEL DERECHO
+============================ */
+
+.panel {
+
+margin-left: 150px;
+width: 340px;
+
+display: flex;
+
+flex-direction: column;
+
+justify-content: center;
+
+}
+
+
+/* TITULO */
+
+.titulo {
+
+font-size: 26px;
+
+margin-bottom: 15px;
+
+color: #38bdf8;
+
+}
+
+
+/* LETRA */
+
+.letra {
+
+font-size: 80px;
+
+font-weight: bold;
+
+margin-bottom: 10px;
+
+}
+
+
+/* PREGUNTA */
+
+.pregunta {
+
+font-size: 18px;
+
+margin-bottom: 20px;
+
+color: #cbd5e1;
+
+min-height: 50px;
+
+}
+
+
+/* INPUT */
+
+.input {
+
+width: 100%;
+
+padding: 18px;
+
+font-size: 22px;
+
+border-radius: 10px;
+
+border: none;
+
+outline: none;
+
+margin-bottom: 20px;
+
+background: #0f172a;
+
+color: white;
+
+border: 2px solid #38bdf8;
+
+}
+
+
+/* BOTONES */
+
+.botones {
+
+display: flex;
+
+gap: 10px;
+
+}
+
+
+.botones button {
+
+flex: 1;
+
+padding: 14px;
+
+font-size: 16px;
+
+border-radius: 10px;
+
+border: none;
+
+cursor: pointer;
+
+background: #2563eb;
+
+color: white;
+
+transition: 0.2s;
+
+}
+
+
+.botones button:hover {
+
+background: #1d4ed8;
+
+}
+
+
+/* RESULTADO */
+
+.resultado {
+
+text-align: center;
+
+font-size: 20px;
+
+}
+
+/* ============================
+   TIMER
+============================ */
+
+.timer {
+
+margin-top: 117px;
+
+position: absolute;
+
+top: 20px;
+
+right: 380px;
+
+z-index: 6000;
+
+font-size: 42px;
+
+font-weight: bold;
+
+color: #38bdf8;
+padding: 12px 25px;
+
+border-radius: 12px;
+font-family: monospace;
+
+}
+
+.timer.rojo {
+
+color: #ef4444;
+
+box-shadow:
+
+0 0 20px #ef4444;
+
+}

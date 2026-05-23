@@ -1,0 +1,707 @@
+.home-container {
+  width: 100%;
+  margin-top: 100px; /* para no tapar el navbar fijo */
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  background-color: #0a1a40;
+}
+
+/* Banner principal */
+.home-banner {
+  position: relative;
+  width: 100%;
+  height: 800px;
+  overflow: hidden;
+  margin-top: -40px;
+}
+
+.banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.6);
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.banner-text h1 {
+  font-size: 3rem;
+  color: #00bfff;
+  text-shadow: 0 0 10px #00bfff;
+}
+
+.banner-text p {
+  font-size: 1.5rem;
+  margin-top: 1rem;
+}
+
+/*css seccio imatges mes contingut*/
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.blue-container {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== BLOQUES ===== */
+.blue-block {
+  display: flex;
+  width: 100%;
+  height: 100vh; /* pantalla completa */
+  overflow: hidden;
+  transition: all 0.5s ease;
+}
+
+.blue-block.left .blue-image { order: 0; }
+.blue-block.left .blue-content { order: 1; }
+
+.blue-block.right .blue-image { order: 1; }
+.blue-block.right .blue-content { order: 0; }
+
+/* ===== IMAGEN ===== */
+.blue-image {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.blue-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.65); /* ajustat per colors web */
+  transition: transform 1s ease, filter 0.5s ease;
+}
+
+.blue-image:hover img {
+  transform: scale(1.05);
+  filter: brightness(0.85);
+}
+
+/* ===== CONTENIDO ===== */
+.blue-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3rem 4rem;
+  background: linear-gradient(
+    to bottom right,
+    rgba(10,26,64,0.9),
+    rgba(0,15,40,0.9)
+  );
+  color: #00bfff; /* color coherent amb web */
+  text-shadow: 0 0 12px rgba(0,191,255,0.6);
+  border-left: 2px solid rgba(0,191,255,0.5);
+  border-right: 2px solid rgba(0,191,255,0.5);
+}
+
+.blue-content h2 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+  font-family: "Orbitron", sans-serif;
+}
+
+.blue-content p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  font-family: "Poppins", sans-serif;
+  color: #cceeff;
+}
+
+/* ===== BOTÓN FUTURISTA ===== */
+.blue-button {
+  margin-top: 1.5rem;
+  padding: 0.9rem 2.2rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  color: #fff;
+  background: rgba(0,191,255,0.2);
+  border: 2px solid rgba(0,191,255,0.6);
+  border-radius: 10px;
+  box-shadow:
+    0 0 20px rgba(0,191,255,0.6),
+    inset 0 0 15px rgba(0,191,255,0.3);
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.blue-button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(0,191,255,0.8);
+  border-radius: 10px;
+  box-shadow:
+    0 0 15px rgba(0,191,255,0.7),
+    inset 0 0 20px rgba(0,191,255,0.4);
+  pointer-events: none;
+}
+
+.blue-button:hover {
+  background: rgba(0,191,255,0.3);
+  transform: scale(1.05);
+  box-shadow:
+    0 0 35px rgba(0,191,255,1),
+    inset 0 0 25px rgba(0,191,255,0.6);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .blue-content {
+    padding: 2rem 3rem;
+  }
+  .blue-content h2 {
+    font-size: 2.2rem;
+  }
+  .blue-content p {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .blue-block {
+    flex-direction: column;
+  }
+  .blue-image, .blue-content {
+    flex: unset;
+    width: 100%;
+    height: 50vh;
+  }
+  .blue-content {
+    padding: 2rem;
+    text-align: center;
+    border-left: none;
+    border-right: none;
+  }
+  .blue-content h2 {
+    font-size: 2rem;
+  }
+  .blue-content p {
+    font-size: 1rem;
+  }
+  .blue-button {
+    margin: 1rem auto 0 auto;
+  }
+}
+
+
+
+
+
+
+
+
+/* Sección de información */
+.home-info {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.home-info h2 {
+  font-size: 2.2rem;
+  color: #00bfff;
+  margin-bottom: 2rem;
+}
+
+.info-cards {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.card img {
+  width: 100%; /* ocupa todo el ancho de la tarjeta */
+  height: 180px; /* altura fija */
+  object-fit: cover; /* mantiene proporción y recorta si hace falta */
+  border-radius: 15px; /* esquinas redondeadas */
+  margin-bottom: 1rem;
+  box-shadow: 0 5px 15px rgba(0,191,255,0.3); /* efecto sutil */
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,191,255,0.5);
+}
+
+.card {
+  background: rgba(0, 0, 25, 0.8);
+  padding: 2rem;
+  border-radius: 15px;
+  width: 280px;
+  box-shadow: 0 5px 15px rgba(0, 191, 255, 0.3);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: #00bfff;
+  margin-bottom: 1rem;
+}
+
+.card p {
+  font-size: 1rem;
+  color: #fff;
+}
+
+/* Otra sección de información */
+.home-more-info {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.home-more-info h2 {
+  font-size: 2rem;
+  color: #00bfff;
+  margin-bottom: 1rem;
+}
+
+.home-more-info p {
+  font-size: 1.1rem;
+  max-width: 800px;
+  margin: 0 auto;
+  color: #ccc;
+}
+/* Contenedor de la imagen overlay para centrarla */
+.banner-overlay-container {
+  display: flex;
+  justify-content: center;
+  margin-top: -570px; /* negativo para subir la imagen sobre el banner */
+  z-index: 1; /* encima del banner */
+  position: relative;
+}
+
+/* Imagen superpuesta en flujo normal */
+.banner-overlay {
+  width: 1400px; /* ajusta según tu diseño */
+  max-width: 95%;
+}
+
+/* Ya no necesitamos margen gigante en .home-info */
+.home-info {
+  margin-top: 0; /* o un pequeño espacio si quieres */
+}
+/* ===================== SECCIÓ DESTACADA + CANVI BANNER ===================== */
+.home-highlight {
+  position: relative;
+  padding: 6rem 2rem 5rem 2rem;
+  background: linear-gradient(to bottom, rgba(10,26,64,0.95) 0%, #081135 100%);
+  z-index: 2;
+  overflow: hidden;
+  top: -70px;
+}
+
+/* Overlay suau per barrejar amb el banner */
+.home-highlight::before {
+  content: "";
+  position: absolute;
+  top: -80px;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: linear-gradient(to bottom, rgba(10,26,64,0), rgba(10,26,64,1));
+  z-index: -1;
+}
+
+/* Contingut intern */
+.highlight-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1400px;
+  margin: 0 auto;
+  gap: 5rem; /* més separació entre text i imatge */
+  position: relative;
+  z-index: 1;
+}
+
+/* Text destacat */
+.highlight-text {
+  flex: 1;
+  min-width: 300px;
+  color: #fff;
+  padding-right: 2rem;
+}
+
+.highlight-text h2 {
+  font-size: 3.2rem; /* lleuger augment */
+  color: #00bfff;
+  margin-bottom: 2rem; /* més separació títol-text */
+  text-shadow: 0 0 20px rgba(0,191,255,0.8);
+}
+
+.highlight-text p {
+  font-size: 1.7rem; /* text més gran i llegible */
+  color: #ccc;
+  line-height: 1.8;
+}
+
+.highlight-image {
+  flex: 1.5; /* ocupa més espai que el text */
+  min-width: 500px; /* no es fa massa petita */
+  text-align: center;
+  position: relative;
+}
+
+.highlight-image img {
+  width: 120%; /* surt lleugerament del contenidor */
+  max-width: none; /* eliminem limitacions */
+  border-radius: 25px;
+  transition: transform 0.5s, box-shadow 0.5s;
+}
+
+
+.highlight-image img:hover {
+  transform: scale(1.07);
+}
+
+/* Responsive mòbil: text sobre imatge */
+@media (max-width: 900px) {
+  .highlight-content {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 2rem; /* menys espai per mòbil */
+  }
+
+  .highlight-text {
+    padding: 0;
+    margin-top: 2rem;
+  }
+
+  .highlight-image img {
+    max-width: 95%;
+  }
+}
+
+
+/* ---------- WRAPPER FLECHA / PUNTERO ---------- */
+.arrow-wrapper {
+  position: fixed;
+  top: 10%;
+  left: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 999;
+  gap: 12px;
+}
+
+/* ---------- PUNTERO TIPO DIANA (AZUL) ---------- */
+.arrow-container {
+  cursor: pointer;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 4px solid #0a3cff;
+  background: radial-gradient(circle, rgba(0,150,255,0.8) 30%, rgba(0,0,80,0.6) 70%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 15px rgba(0,150,255,0.7), 0 0 25px rgba(0,150,255,0.4) inset;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.arrow-container.open {
+  transform: rotate(90deg) scale(1.1);
+}
+
+.arrow-container img {
+  width: 50%;
+  height: 50%;
+  pointer-events: none;
+  transition: transform 0.3s ease;
+}
+
+.arrow-container img:hover {
+  transform: scale(1.2) rotate(-10deg);
+}
+
+/* ---------- OPCIONS DESPLEGABLES ---------- */
+.arrow-options {
+  position: absolute;
+  top: 90px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: rgba(0, 20, 60, 0.95); /* fons HUD semi-transparent */
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 2px solid #0a3cff;
+  box-shadow: 0 0 15px rgba(0,150,255,0.7), 0 4px 12px rgba(0,0,0,0.5);
+  z-index: 998;
+  opacity: 0;
+  pointer-events: auto; /* ara sí són clicables */
+  animation: fadeIn 0.3s forwards;
+}
+
+/* ---------- BOTONS D’OPCIONS ---------- */
+.arrow-options button {
+  background: linear-gradient(145deg, #0a3cff, #0040ff);
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+  box-shadow: 0 0 8px rgba(0,150,255,0.6);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.arrow-options button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(0,180,255,0.8), 0 0 25px rgba(0,150,255,0.6) inset;
+}
+
+/* ---------- ANIMACIÓ FADE-IN ---------- */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+/* Botones de opciones */
+.option-btn {
+  background-color: #1f8ef1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.option-btn:hover {
+  background-color: #0f6cd4;
+  transform: scale(1.05);
+}
+
+.option-btn:active {
+  transform: scale(0.95);
+}
+/* ===== BANNER BASE ===== */
+.banner2 {
+  margin-top: 35px;
+  position: relative;
+  width: 100%;
+  height: 943px;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+/* Imagen de fondo */
+.banner2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Gradient principal */
+.banner2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(10, 15, 25, 0.95) 0%,
+    rgba(10, 15, 25, 0.75) 40%,
+    rgba(10, 15, 25, 0.3) 70%,
+    transparent 100%
+  );
+  z-index: 1;
+}
+
+/* Capa triangular azul */
+.banner2::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 55%;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    rgba(20, 60, 120, 0.55),
+    rgba(20, 60, 120, 0.15)
+  );
+  clip-path: polygon(0 0, 100% 0, 75% 100%, 0% 100%);
+  z-index: 2;
+}
+
+/* ===== CONTENIDO ===== */
+.banner-content2 {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  padding: 2.5rem 4rem;
+  color: white;
+  z-index: 3;
+}
+
+/* Contenedor logo + botón */
+.banner-left2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 600px;
+}
+
+/* LOGO */
+.banner-logo2 {
+  margin-left: 80px;
+  margin-top: -290px;
+  width: 1054px !important;
+  height: 440px;
+  max-width: 100%;
+  margin-bottom: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.banner-logo2:hover {
+  transform: scale(1.05);
+}
+
+/* BOTÓN futurista con capa azul */
+.futuristic-button2 {
+  margin-left: 180px; /* desktop */
+  margin-top: 20px;
+  padding: 1rem 2.5rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+
+  background: rgba(0, 220, 255, 0.15);
+  color: #ffffff;
+  border: 2px solid rgba(0,220,255,0.6);
+  border-radius: 12px;
+
+  box-shadow:
+    0 28px 60px rgba(0,0,0,0.85),
+    0 0 25px rgba(0,220,255,0.8),
+    inset 0 0 25px rgba(0,220,255,0.3);
+
+  backdrop-filter: blur(6px);
+  position: relative;
+  transition: transform 0.35s ease, box-shadow 0.35s ease, background 0.35s ease;
+}
+
+/* Capa futurista */
+.futuristic-button2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  clip-path: polygon(
+    2% 0%, 98% 0%,
+    100% 10%, 100% 90%,
+    94% 100%, 6% 100%,
+    0% 90%, 0% 12%
+  );
+  border: 1.5px solid rgba(0,220,255,0.9);
+  box-shadow:
+    0 28px 60px rgba(0,0,0,0.85),
+    0 0 35px rgba(0,220,255,0.9),
+    inset 0 0 25px rgba(0,220,255,0.5);
+  pointer-events: none;
+  border-radius: 12px;
+  z-index: -1;
+}
+
+/* Hover futurista */
+.futuristic-button2:hover {
+  transform: scale(1.05);
+  background: rgba(0,220,255,0.25);
+  box-shadow:
+    0 0 50px rgba(0,220,255,1),
+    0 0 20px rgba(0,200,255,0.6) inset;
+}
+
+/* ===== TITULOS ===== */
+.banner-content2 h1 {
+  font-size: 2.6rem;
+  font-weight: 900;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.banner-content2 h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-top: 0.25rem;
+  opacity: 0.85;
+}
+
+.badge2 {
+  margin-top: 1.2rem;
+  border-left: 5px solid #facc15;
+  padding-left: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.subtitle2 {
+  margin-top: 0.4rem;
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .futuristic-button2 {
+    margin-left: -120px;
+  }
+}
+
+@media (max-width: 768px) {
+  .banner-logo2 {
+    width: 260px;
+    height: auto;
+    margin-top: -10px;
+    margin-left: 20px;
+  }
+
+  .futuristic-button2 {
+    margin-left: 0; /* centrado móvil */
+    font-size: 1rem;
+    padding: 0.6rem 1.5rem;
+    margin-left: 125px;
+  }
+
+  .banner-content2 {
+    padding: 1.5rem 2rem;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner-logo2 {
+    width: 220px;
+  }
+
+  .futuristic-button2 {
+    font-size: 0.9rem;
+    padding: 0.5rem 1.2rem;
+  }
+}
+

@@ -1,0 +1,704 @@
+/* =========================
+   FONDO GENERAL
+========================= */
+.enviarCasos-bg {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #0a1a40,
+    #0a1a40,
+    #131f30,
+    #000000
+  );
+  background-size: 400% 400%;
+  animation: fondoAnimado 18s ease infinite;
+}
+
+@keyframes fondoAnimado {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* =========================
+   LAYOUT GENERAL
+========================= */
+.enviarCasos-layout {
+  display: flex;           /* usar flex para control preciso */
+  height: calc(100vh - 80px);
+  margin-top: 80px;
+  margin-left: -630px;
+}
+
+/* =========================
+   COLUMNA IZQUIERDA (FORM)
+========================= */
+.form-scroll {
+  flex: 1;                 /* ocupa todo el espacio disponible */
+  overflow-y: auto;
+  padding: 40px 20px;
+  backdrop-filter: blur(16px);
+
+  /* scrollbar invisible */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.form-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* =========================
+   CONTENEDOR PRINCIPAL FORM
+========================= */
+.form-container {
+  margin: 0 auto 40px;
+  width: 700px !important;
+  margin-left: 670px;
+  max-width: 700px;
+  padding: 2rem;
+  border-radius: 22px;
+    clip-path: polygon(
+    2% 0%, 98% 0%,
+    100% 10%, 100% 90%,
+    94% 100%, 6% 100%,
+    0% 90%, 0% 12%
+  );
+  backdrop-filter: blur(26px);
+}
+
+/* =========================
+   TITULOS
+========================= */
+.form-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #9bdcff;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 14px rgba(0, 191, 255, 0.4);
+}
+
+.form-subtitle {
+  margin-top: 2rem;
+  color: #9bdcff;
+  font-size: 1.35rem;
+  font-weight: 800;
+  text-shadow: 0 0 10px rgba(0, 191, 255, 0.35);
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+.form-caso label {
+  color: #8fcfff;
+  font-weight: 600;
+  margin-top: 1rem;
+  display: block;
+}
+
+.form-caso input,
+.form-caso textarea,
+.form-caso select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 0.5rem;
+  font-size: 1.1rem;
+  background: rgba(15, 30, 70, 0.45);
+  color: #d8ecff;
+  border: 1.5px solid rgba(0, 191, 255, 0.45);
+  border-radius: 12px;
+  box-sizing: border-box;
+  transition: 0.25s;
+}
+
+.form-caso input::placeholder,
+.form-caso textarea::placeholder {
+  color: rgba(200, 220, 255, 0.45);
+}
+
+.form-caso input:focus,
+.form-caso textarea:focus,
+.form-caso select:focus {
+  outline: none;
+  border-color: #6ecbff;
+  box-shadow: 0 0 14px rgba(0, 191, 255, 0.35);
+  background: rgba(15, 35, 90, 0.55);
+}
+
+/* =========================
+   VICTIMAS
+========================= */
+.victima-box {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid rgba(0, 191, 255, 0.2);
+  background: rgba(10, 20, 45, 0.35);
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* =========================
+   BOTONES
+========================= */
+.btn-enviar-caso,
+.btn-agregar-victima {
+  width: 100%;
+  padding: 15px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  border-radius: 16px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-enviar-caso {
+  margin-top: 2rem;
+  background: linear-gradient(135deg, #00bfff, #0077cc);
+  color: #000;
+}
+
+.btn-enviar-caso:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 191, 255, 0.45);
+}
+
+.btn-agregar-victima {
+  margin-top: 1rem;
+  background: rgba(10, 20, 45, 0.6);
+  color: #8fd3ff;
+  border: 1.5px solid rgba(0, 191, 255, 0.6);
+}
+
+.btn-agregar-victima:hover {
+  background: rgba(0, 191, 255, 0.85);
+  color: #000;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   PROGRESO
+========================= */
+.barra-progreso {
+  width: 100%;
+  height: 18px;
+  background: rgba(0, 191, 255, 0.15);
+  border-radius: 10px;
+  margin: 1rem 0;
+  overflow: hidden;
+}
+
+.progreso-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #00bfff, #6ecbff);
+  width: 0%;
+  border-radius: 10px;
+  transition: width 0.3s ease-in-out;
+}
+
+/* =========================
+   MENSAJE GAMIFICADO
+========================= */
+.mensaje-gamificado {
+  margin: 1rem 0;
+  padding: 0.6rem 1rem;
+  background: rgba(0, 191, 255, 0.15);
+  color: #9bdcff;
+  font-weight: 700;
+  text-align: center;
+  border-radius: 12px;
+  animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* =========================
+   COLUMNA DERECHA (IMAGEN ÚNICA)
+========================= */
+.imagen-lateral {
+  margin-top: -745px;
+  width: 400px;                  /* ocupa menos que el formulario, a la derecha */
+  display: flex;
+  justify-content: center;
+  align-items: center;         /* centra verticalmente */
+  position: relative;
+  overflow: visible;           /* que no recorte la imagen */
+  margin-left: 1130px;           /* siempre a la derecha */
+}
+
+.imagen-fondo {
+  width: auto;                 /* deja que se ajuste proporcionalmente */
+  height: 80%;                 /* ocupa la mayoría de la altura de la columna */
+  max-height: 90vh;            /* no pase de la ventana */
+  object-fit: contain;         /* que no se recorte */
+  border-radius: 20px;
+}
+
+/* overlay opcional */
+.imagen-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(0,0,0,0.25), rgba(0,0,0,0.85));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #9bdcff;
+  pointer-events: none;
+}
+
+.imagen-overlay h1 {
+  font-size: 2rem;
+  text-align: center;
+  font-weight: 900;
+}
+
+.imagen-overlay p {
+  font-size: 1rem;
+  text-align: center;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+  .enviarCasos-layout {
+    flex-direction: column;  /* formulario arriba, imagen desaparece */
+  }
+
+  .imagen-lateral {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .form-container {
+    width: 95%;
+    padding: 1.4rem;
+  }
+
+  .form-title {
+    font-size: 1.7rem;
+  }
+
+  .btn-enviar-caso,
+  .btn-agregar-victima {
+    font-size: 1.15rem;
+    padding: 14px;
+  }
+}
+/* =========================
+   RESPONSIVE MOBILE OPTIMIZADO
+========================= */
+@media (max-width: 900px) {
+  .enviarCasos-layout {
+    flex-direction: column;       /* formulario arriba */
+    align-items: center;
+    margin-top: 20px;
+    margin-left: 0;
+    height: auto;
+    padding: 0 10px;
+  }
+
+  .form-scroll {
+    width: 100%;
+    padding: 20px 10px;
+  }
+
+  .form-container {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto 30px;
+    padding: 1.8rem;
+    border-radius: 18px;
+    background: rgba(12, 18, 35, 0.45); /* más claro y agradable */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6),
+                inset 0 0 20px rgba(0, 191, 255, 0.05);
+    backdrop-filter: blur(20px);
+  }
+
+  .form-title {
+    font-size: 1.8rem;
+    text-align: center;
+    margin-bottom: 1.2rem;
+  }
+
+  .form-subtitle {
+    font-size: 1.25rem;
+  }
+
+  .form-caso input,
+  .form-caso textarea,
+  .form-caso select {
+    font-size: 1rem;
+    padding: 10px;
+    border-radius: 10px;
+  }
+
+  .btn-enviar-caso,
+  .btn-agregar-victima {
+    font-size: 1.1rem;
+    padding: 12px;
+    border-radius: 14px;
+  }
+
+  .barra-progreso {
+    height: 16px;
+  }
+
+  .mensaje-gamificado {
+    font-size: 0.95rem;
+    padding: 0.5rem 0.8rem;
+  }
+
+  /* Ocultar la imagen lateral para que no se vea gigante */
+  .imagen-lateral {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .form-container {
+    padding: 1.4rem;
+  }
+
+  .form-title {
+    font-size: 1.6rem;
+  }
+
+  .form-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .btn-enviar-caso,
+  .btn-agregar-victima {
+    font-size: 1rem;
+    padding: 10px;
+  }
+
+  .form-caso input,
+  .form-caso textarea,
+  .form-caso select {
+    font-size: 0.95rem;
+    padding: 8px;
+  }
+}
+@media (max-width: 768px) {
+  /* Layout general */
+  .enviarCasos-layout {
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 10px 0 10px;
+    height: auto;
+  }
+
+  /* Formulario */
+  .form-container {
+    width: 100% !important;           /* ocupa todo el ancho */
+    max-width: 380px;      /* tamaño compacto pero cómodo */
+    padding: 1.2rem;       /* menos padding para móvil */
+    margin: 0 auto 15px;
+    border-radius: 16px;
+    background: rgba(12, 18, 35, 0.45);
+    box-shadow:
+      0 10px 25px rgba(0, 0, 0, 0.5),
+      inset 0 0 15px rgba(0, 191, 255, 0.05);
+    backdrop-filter: blur(16px);
+  }
+
+  /* Títulos */
+  .form-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .form-subtitle {
+    font-size: 1.1rem;
+    margin-top: 1rem;
+  }
+
+  /* Inputs, textarea, select */
+  .form-caso input,
+  .form-caso textarea,
+  .form-caso select {
+    font-size: 0.95rem;
+    padding: 8px;
+    border-radius: 10px;
+    margin-top: 0.4rem;
+  }
+
+  /* Textarea más compacta */
+  .form-caso textarea {
+    height: 70px;
+  }
+
+  /* Botones */
+  .btn-enviar-caso,
+  .btn-agregar-victima {
+    font-size: 1rem;
+    padding: 10px;
+    border-radius: 12px;
+  }
+
+  /* Barra de progreso */
+  .barra-progreso {
+    height: 12px;
+  }
+
+  .progreso-fill {
+    border-radius: 6px;
+  }
+
+  /* Mensaje gamificado */
+  .mensaje-gamificado {
+    font-size: 0.9rem;
+    padding: 0.4rem 0.6rem;
+  }
+
+  /* Ocultar imagen lateral */
+  .imagen-lateral {
+    display: none;
+  }
+}
+/*millores futures*/
+
+
+
+/* =========================
+   CONTENEDOR FORMULARIO FUTURISTA
+========================= */
+.form-container {
+  position: relative;
+  width: 900px;
+  max-width: 96%;
+  max-height: 76vh;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  padding: 2rem 2.5rem 3rem;
+  box-sizing: border-box;
+
+  /* Forma futurista exacte */
+  clip-path: polygon(
+    2% 0%, 98% 0%,
+    100% 10%, 100% 90%,
+    94% 100%, 6% 100%,
+    0% 90%, 0% 12%
+  );
+  /* Fons transparent */
+  background: transparent !important;
+  border: 2px solid rgba(0,220,255,0.6);
+
+  box-shadow:
+    0 28px 60px rgba(0,0,0,0.85),
+    0 0 25px rgba(0,220,255,0.8),
+    inset 0 0 25px rgba(0,220,255,0.3);
+  backdrop-filter: blur(6px);
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  transition: transform 0.35s ease;
+}
+
+/* Scroll invisible */
+.form-container::-webkit-scrollbar { width: 0; }
+.form-container { scrollbar-width: none; -ms-overflow-style: none; }
+
+/* Línia interior futurista que segueix el polygon */
+.form-container::before {
+  content: "";
+  height: 1450px !important;
+  position: absolute;
+  inset: 0;
+  clip-path: polygon(
+    2% 0%, 98% 0%,
+    100% 10%, 100% 90%,
+    94% 100%, 6% 100%,
+    0% 90%, 0% 12%
+  );
+  border: 1.5px solid rgba(0,220,255,0.9);
+  box-shadow:
+    0 28px 60px rgba(0,0,0,0.85),
+    0 0 35px rgba(0,220,255,0.9),
+    inset 0 0 25px rgba(0,220,255,0.5);
+  pointer-events: none;
+  z-index: -1;
+}
+
+
+/* Hover efecto */
+.form-container:hover {
+  transform: translateY(-3px) scale(1.01);
+}
+
+/* =========================
+   HERO IMAGE
+========================= */
+.tramite-form-hero {
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+
+  clip-path: polygon(
+    12% 3%, 88% 3%,
+    97% 12%, 97% 88%,
+    88% 97%, 12% 97%,
+    3% 88%, 3% 12%
+  );
+
+  border-bottom: 2px solid rgba(0,220,255,0.6);
+  border-radius: 12px;
+}
+
+.tramite-form-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+
+  transform: scale(1.05);
+  filter: brightness(1.15) contrast(1.1) saturate(1.25);
+  transition: transform 0.6s ease, filter 0.6s ease;
+}
+
+.form-container:hover .tramite-form-hero img {
+  transform: scale(1.12) rotate(-0.5deg);
+  filter: brightness(1.25) contrast(1.2) saturate(1.35);
+}
+
+/* =========================
+   BLOQUES INPUT
+========================= */
+.form-caso {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  position: relative;
+}
+
+/* Labels */
+.form-caso label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #7deaff;
+  text-shadow: 0 0 6px rgba(0,234,255,0.6);
+}
+
+/* Inputs / textarea / select */
+.form-caso input,
+.form-caso textarea,
+.form-caso select {
+  width: 98%;
+  min-height: 46px;
+
+  padding: 0.8rem 1.2rem;
+  font-size: 1rem;
+  color: #ffffff;
+
+  background: rgba(5,15,40,0.95);
+  border: 1.5px solid rgba(0,220,255,0.5);
+  border-radius: 6px;
+
+  outline: none;
+
+  box-shadow:
+    0 0 12px rgba(0,220,255,0.3),
+    inset 0 0 15px rgba(0,220,255,0.2);
+
+  transition: all 0.3s ease;
+}
+
+/* Focus */
+.form-caso input:focus,
+.form-caso textarea:focus,
+.form-caso select:focus {
+  background: rgba(5,20,45,0.95);
+  border-color: #00f0ff;
+
+  box-shadow:
+    0 0 18px rgba(0,240,255,0.7),
+    inset 0 0 20px rgba(0,200,255,0.25);
+}
+
+/* Placeholder */
+.form-caso input::placeholder,
+.form-caso textarea::placeholder {
+  color: rgba(125,234,255,0.5);
+  font-style: italic;
+}
+
+/* =========================
+   BOTÓN
+========================= */
+.form-container button {
+  width: 98%;
+  margin-top: 1.5rem;
+  padding: 1rem;
+
+  border: none;
+  border-radius: 12px;
+
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+
+  background: linear-gradient(135deg, #00f0ff, #0066ff);
+  color: #001018;
+
+  box-shadow: 0 0 28px rgba(0,240,255,0.8);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.aviso-legal {
+  margin-top: 10px;
+  /* tipografia mas gruesa*/
+  font-weight: 600;
+  font-size: 0.99rem;
+  background: linear-gradient(135deg, #00f0ff, #0066ff);
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  color: rgb(255, 255, 255);
+}
+
+.form-container button:hover {
+  transform: scale(1.05);
+  box-shadow:
+    0 0 50px rgba(0,240,255,1),
+    0 0 20px rgba(0,200,255,0.6) inset;
+  background: linear-gradient(135deg, #00f8ff, #007fff);
+}
+
+/* =========================
+   X DE CIERRE
+========================= */
+.tramite-close-btn {
+  align-self: flex-end;
+  width: 45px;
+  height: 45px;
+
+  font-size: 2rem;
+  font-weight: bold;
+  line-height: 1;
+
+  color: #00eaff;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.tramite-close-btn:hover {
+  color: #00f8ff;
+  transform: scale(1.2);
+}

@@ -1,0 +1,19 @@
+{
+    "bannerboton": "Ficha tu hora de trabajo",
+    "rankingTitle": "TOP 10 POLICÍAS",
+    "rankingEmpty": "No hay datos",
+
+    "shiftTitleStart": "INICIAR TURNO",
+    "shiftTitleEnd": "FINALIZAR TURNO",
+    "shiftSubtitle": "Sistema de control de servicio activo",
+
+    "badgePlaceholder": "Código de placa",
+
+    "startShift": "▶ INICIAR SERVICIO",
+    "endShift": "⏹ FINALIZAR SERVICIO",
+
+    "level": "Nivel",
+    "cases": "casos resueltos",
+    "streak": "Racha",
+    "points": "puntos"
+}

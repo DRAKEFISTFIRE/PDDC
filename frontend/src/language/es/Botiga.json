@@ -1,0 +1,32 @@
+{
+  "buscarPlaceholder": "Buscar producto...",
+  "todasCategorias": "Todas las categorías",
+  "bannerDescripcion": "Compra entradas y experiencias exclusivas",
+  "bannerTitulo": "Benvenido a la tienda de PDDC",
+  "categorias": {
+    "Fiestas": "Fiestas",
+    "Conciertos": "Conciertos",
+    "Bares, Restaurantes o Hosteleria": "Bares / Restaurantes",
+    "Otros": "Otros"
+  },
+  "comprarBtn": "Comprar",
+  "compraExitosa": "Comprovación de compra hecha correcamente",
+  "confirmarEscaneo": "Confirmar Escaneo Correcto",
+  "mensajeTrasEscaneo": "✅ Has comprado: {titulo}! Accede para confirmar la compra con el código: {codigo}",
+  "irAConfirmar": "Ir a confirmar",
+  "puntos": "puntos",
+  "productos": {
+    "E7933E990A85": {
+      "titulo": "Entrada Concierto Rock",
+      "descripcion": "Entrada para el concierto de rock del 2026"
+    },
+    "PROD002": {
+      "titulo": "Entrada Fiesta Electrónica",
+      "descripcion": "Entrada VIP para fiesta electrónica"
+    },
+    "PROD003": {
+      "titulo": "Cena en Restaurante Gourmet",
+      "descripcion": "Experiencia gastronómica de 3 platos"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "pageTitle": "Submit Case",
+  "modoTexto": "Text",
+  "modoAudio": "Audio",
+  "titulo": "Case Title",
+  "descripcion": "Description",
+  "descripcionPlaceholder": "Describe what happened...",
+  "tipo": "Case Type",
+  "tipoOpciones": ["Robbery", "Disappearance", "Fraud", "ComplexCrime"],
+  "prioridad": "Priority",
+  "prioridadOpciones": ["Low", "Medium", "High"],
+  "victimasTitle": "Victims",
+  "añadirVictima": "+ Add another victim",
+  "ubicacionTitle": "Location",
+  "obtenerUbicacion": "Get my location",
+  "grabarAudio": "🎙️ Record",
+  "detenerAudio": "⏹️ Stop",
+  "transcripcion": "Transcription",
+  "enviar": "Submit Case",
+  "mensajeUbicacionError": "Could not get location",
+  "navegadorSinGeolocalizacion": "Your browser does not support geolocation",
+  "micError": "Could not access microphone",
+  "tituloPlaceholder": "Enter the case title...",
+  "nombre": "Victim Name",
+  "dni": "Victim ID",
+  "avisoLegalText": "LEGAL NOTICE: Submitting false cases or misleading information is a crime and may result in JUDICIAL CONSEQUENCES. Be honest and responsible with the information you share."
+
+}

@@ -1,0 +1,28 @@
+{
+  "pageTitle": "Enviar Caso",
+  "modoTexto": "Texto",
+  "modoAudio": "Audio",
+  "titulo": "Título del Caso",
+  "descripcion": "Descripción",
+  "descripcionPlaceholder": "Describe lo ocurrido...",
+  "tipo": "Tipo de Caso",
+  "tipoOpciones": ["Robo", "Desaparicion", "Fraude", "DelitoComplejo"],
+  "prioridad": "Prioridad",
+  "prioridadOpciones": ["Baja", "Media", "Alta"],
+  "victimasTitle": "Víctimas",
+  "añadirVictima": "+ Añadir otra víctima",
+  "ubicacionTitle": "Ubicación",
+  "obtenerUbicacion": "Obtener mi ubicación",
+  "grabarAudio": "🎙️ Grabar",
+  "detenerAudio": "⏹️ Detener",
+  "transcripcion": "Transcripción",
+  "enviar": "Enviar Caso",
+  "mensajeUbicacionError": "No se pudo obtener la ubicación",
+  "navegadorSinGeolocalizacion": "Tu navegador no soporta geolocalización",
+  "micError": "No se pudo acceder al micrófono",
+  "tituloPlaceholder": "Escribe el título del caso...",
+  "nombre": "Nombre de la víctima",
+  "dni": "DNI de la víctima",
+  "avisoLegalText": "LEGAL NOTICE: Submitting false cases or misleading information is a crime and may lead to LEGAL CONSEQUENCES. Be honest and responsible with the information you provide."
+
+}

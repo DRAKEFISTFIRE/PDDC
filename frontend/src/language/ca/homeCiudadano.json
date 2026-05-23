@@ -1,0 +1,35 @@
+{
+  "servicesTitle": "Serveis destacats",
+  "service1Title": "Tràmits en línia",
+  "service1Text": "Realitza els teus tràmits des de casa, sense cues ni esperes.",
+  "servicesBoton1": "Accedir als tràmits",
+  "servicesBoton2": "Enviar casos",
+  "optionarrow1": "Accedir a Serveis",
+  "optionarrow2": "Accedir a una altra cosa",
+  "service2Title": "Avisos ciutadans",
+  "service2Text": "Informa d’incidències a la teva comunitat i segueix l’estat de la sol·licitud.",
+  "servicesText": "Observa els nostres serveis policials i informa't en què et podem ajudar.",
+  "service3Title": "Contacte directe",
+  "service3Text": "Comunica’t fàcilment amb les autoritats per resoldre dubtes o consultes.",
+  "highlightTitle": "Protegim la teva ciutat",
+  "highlightText": "Notícies, alertes i recursos en temps real per mantenir la comunitat segura i connectada.",
+  "infoTitle": "Informació rellevant",
+  "infoText": "Aquí trobaràs notícies, actualitzacions i recursos importants per a tots els ciutadans. Mantén-te informat i participa activament a la teva comunitat.",
+
+  "sectionBlue_block1_title": "Enviar Casos",
+  "sectionBlue_block1_text": "Envia casos i senta't segur! Els policies t'ajudaran, nosaltres et protegirem!",
+  "sectionBlue_block1_button": "Accedir",
+
+  "sectionBlue_block2_title": "Explora els teus tràmits",
+  "sectionBlue_block2_text": "Com a ciutadà, fes cada un dels tràmits possibles dins d'aquesta aplicació que t'ajudem a obtenir, confia en nosaltres!",
+  "sectionBlue_block2_button": "Accedir",
+
+  "sectionBlue_block3_title": "Botiga",
+  "sectionBlue_block3_text": "Amb els teus punts obtinguts, compra en la botiga diferents vals per concerts, cafès o qualsevol tema.",
+  "sectionBlue_block3_button": "Accedir",
+
+  "sectionBlue_block4_title": "Comprovar Producte",
+  "sectionBlue_block4_text": "Tinguent el teu producte de la botiga, amb el codi de producte adjuntat, comprova la teva compra!",
+  "sectionBlue_block4_button": "Accedir",
+  "bannerboton": "Observa les teves possibilitats"
+}

@@ -1,0 +1,184 @@
+/* =========================
+   JUSTIFICAR COMPRA – FUTURISTA CON IMAGEN LATERAL
+========================= */
+
+.justificar-bg {
+  background-color: var(--bg-main, #0b1220);
+  min-height: 100vh;
+  padding-top: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  color: var(--text-main, #e5e7eb);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.justificar-container {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  align-items: flex-start;
+  max-width: 1200px;   /* contenedor más grande */
+  width: 95%;
+  margin-top: 60px;
+}
+
+/* Formulario futurista */
+.justificar-form-container {
+  flex: 2; /* ocupa más espacio que la imagen */
+  max-width: 650px;    /* formulario más ancho */
+  position: relative;
+  padding: 2rem 3rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  /* Clip futurista */
+  clip-path: polygon(
+    2% 0%, 98% 0%,
+    100% 10%, 100% 90%,
+    94% 100%, 6% 100%,
+    0% 90%, 0% 12%
+  );
+  background: transparent;
+  border: 2px solid rgba(0,220,255,0.6);
+
+  box-shadow:
+    0 28px 60px rgba(0,0,0,0.85),
+    0 0 25px rgba(0,220,255,0.8),
+    inset 0 0 25px rgba(0,220,255,0.3);
+  backdrop-filter: blur(6px);
+
+  overflow-y: auto;
+  overflow-x: hidden;
+  transition: transform 0.35s ease;
+}
+
+.justificar-form-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  height: 1800px;
+  clip-path: polygon(
+    2% 0%, 98% 0%,
+    100% 10%, 100% 90%,
+    94% 100%, 6% 100%,
+    0% 90%, 0% 12%
+  );
+  border: 1.5px solid rgba(0,220,255,0.9);
+  box-shadow:
+    0 28px 60px rgba(0,0,0,0.85),
+    0 0 35px rgba(0,220,255,0.9),
+    inset 0 0 25px rgba(0,220,255,0.5);
+  pointer-events: none;
+  z-index: -1;
+}
+.justificar-form-container::-webkit-scrollbar { width: 0; }
+.justificar-form-container { scrollbar-width: none; -ms-overflow-style: none; }
+
+
+
+/* Título */
+.justificar-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #9bdcff;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 14px rgba(0, 191, 255, 0.4);
+}
+
+/* Subtítulo */
+.justificar-subtitle {
+  text-align: center;
+  font-size: 1rem;
+  color: #00bfff;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+/* Inputs */
+.justificar-input {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1.5px solid rgba(0,220,255,0.5);
+  background: #0a1a40;
+  color: #d0e8ff;
+  outline: none;
+  box-shadow: 0 0 12px rgba(0,220,255,0.3), inset 0 0 15px rgba(0,220,255,0.2);
+  box-sizing: border-box;
+}
+
+.justificar-input:focus {
+  background: rgba(5,20,45,0.95);
+  border-color: #00f0ff;
+  box-shadow: 0 0 18px rgba(0,240,255,0.7), inset 0 0 20px rgba(0,200,255,0.25);
+}
+
+/* Botón */
+.justificar-btn {
+  width: 98%;
+  padding: 1rem;
+  margin-top: 1.5rem;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #00f0ff, #0066ff);
+  color: #001018;
+  box-shadow: 0 0 28px rgba(0,240,255,0.8);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.justificar-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 50px rgba(0,240,255,1), 0 0 20px rgba(0,200,255,0.6) inset;
+  background: linear-gradient(135deg, #00f8ff, #007fff);
+}
+
+/* Mensajes */
+.justificar-mensaje {
+  margin-top: 1rem;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #28a745;
+}
+.justificar-mensaje.error { color: #f87171; }
+
+/* QR */
+.justificar-qr img {
+  max-width: 200px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.7);
+}
+
+/* Imagen lateral */
+.justificar-image {
+  flex: 3;               /* imagen ocupa más espacio que el formulario */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.justificar-image img {
+  width: auto;
+  height: 100%;
+  max-height: 250vh;     /* imagen gigante */
+  object-fit: contain;
+  border-radius: 20px;
+}
+/* Responsive */
+@media (max-width: 768px) {
+  .justificar-container {
+    flex-direction: column;
+    padding: 2rem;
+    gap: 1.5rem;
+  }
+
+  .justificar-title { font-size: 1.8rem; }
+  .justificar-btn { font-size: 1rem; padding: 14px; }
+}

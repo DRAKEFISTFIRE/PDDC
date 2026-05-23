@@ -1,0 +1,504 @@
+/* =========================
+   PÀGINA TRÀMITS (NOVA VERSIÓ)
+   ========================= */
+
+.tramite-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 2rem 3rem;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #0a1a40 0%, #00040a 100%);
+  font-family: 'Inter', sans-serif;
+}
+
+/* Wrapper principal: cards + imatge */
+.tramites-container-wrapper {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 4rem;
+  width: 100%;
+}
+
+/* GRID DE TRÀMITS */
+.tramites-container2 {
+  margin-top: -0.1rem;
+  max-width: 700px;
+  margin-left: 100px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 3.1rem;
+  
+}
+
+
+/* =========================
+   GAME CARD – FORMA HUD
+   ========================= */
+
+.game-card {
+  position: relative;
+  width: 100%;
+  height: 345px;
+  cursor: pointer;
+  background:
+    linear-gradient(160deg, #0b1f3f 0%, #050b1c 100%);
+  clip-path: polygon(
+    6% 0%, 94% 0%,
+    100% 10%, 100% 90%,
+    94% 100%, 6% 100%,
+    0% 90%, 0% 10%
+  );
+  border: 2px solid rgba(0, 200, 255, 0.6);
+  box-shadow:
+    0 16px 35px rgba(0, 0, 0, 0.75),
+    inset 0 0 18px rgba(0, 200, 255, 0.25);
+  overflow: hidden;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* Marc intern futurista */
+.game-card::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  clip-path: polygon(
+    6% 0%, 94% 0%,
+    100% 10%, 100% 90%,
+    94% 100%, 6% 100%,
+    0% 90%, 0% 10%
+  );
+  border: 1.5px solid rgba(0, 220, 255, 0.9);
+  box-shadow:
+    inset 0 0 14px rgba(0, 220, 255, 0.5),
+    0 0 14px rgba(0, 220, 255, 0.6);
+  pointer-events: none;
+}
+
+/* Soroll digital / textura */
+.game-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(
+      45deg,
+      rgba(0, 200, 255, 0.05) 0px,
+      rgba(0, 200, 255, 0.05) 2px,
+      transparent 2px,
+      transparent 6px
+    );
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+/* Hover tipus joc */
+.game-card:hover {
+  transform: translateY(-10px) scale(1.04);
+  box-shadow:
+    0 24px 50px rgba(0, 0, 0, 0.85),
+    0 0 30px rgba(0, 220, 255, 0.8),
+    inset 0 0 25px rgba(0, 220, 255, 0.3);
+}
+
+/* =========================
+   HEADER SUPERIOR
+   ========================= */
+
+.game-card-header {
+  position: absolute;
+  top: 14px;
+  width: 100%;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #00e0ff;
+  text-transform: uppercase;
+  text-shadow: 0 0 10px rgba(0, 220, 255, 0.9);
+}
+
+/* =========================
+   IMATGE CENTRAL
+   ========================= */
+
+.game-card-image {
+  position: absolute;
+  top: 58px;
+  left: 18px;
+  right: 18px;
+  height: 190px;
+  clip-path: polygon(
+    8% 0%, 92% 0%,
+    100% 12%, 100% 88%,
+    92% 100%, 8% 100%,
+    0% 88%, 0% 12%
+  );
+  background: #020814;
+  border: 2px solid rgba(0, 220, 255, 0.9);
+  box-shadow:
+    inset 0 0 18px rgba(0, 220, 255, 0.5),
+    0 0 18px rgba(0, 220, 255, 0.6);
+  overflow: hidden;
+}
+
+.game-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transform: scale(1.05);
+  transition: transform 0.45s ease, filter 0.45s ease;
+}
+
+.game-card:hover .game-card-image img {
+  transform: scale(1.18);
+  filter: brightness(1.15) contrast(1.1);
+}
+
+/* =========================
+   TÍTOL INFERIOR
+   ========================= */
+
+.game-card-title {
+  position: absolute;
+  bottom: 18px;
+  width: 100%;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #ffffff;
+  opacity: 0.9;
+  text-shadow: 0 0 6px rgba(0, 0, 0, 0.7);
+}
+
+
+.tramite-icon-wrapper {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 1rem auto;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #00f0ff, #0055ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  box-shadow: 0 0 15px rgba(0,191,255,0.5), inset 0 0 10px rgba(0,255,255,0.2);
+}
+
+.tramite-card:hover .tramite-icon-wrapper {
+  transform: scale(1.15);
+  box-shadow: 0 0 25px rgba(0,191,255,0.8), inset 0 0 12px rgba(0,255,255,0.4);
+  background: linear-gradient(145deg, #00f8ff, #007fff);
+}
+
+.tramite-icon {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.tramite-card:hover .tramite-icon {
+  transform: scale(1.3);
+  filter: drop-shadow(0 0 8px #00f0ff);
+}
+
+.tramite-card h4 {
+  color: #00c6ff;
+  font-size: 1.35rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  text-shadow: 0 0 8px rgba(0,198,255,0.6);
+}
+
+.tramite-card p {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.5;
+  text-shadow: 0 0 4px rgba(0,0,0,0.4);
+}
+ 
+
+/* =========================
+   IMATGE LATERAL
+   ========================= */
+
+.imagenTramites {
+  margin-top: 50px;
+  flex-shrink: 0;
+  margin-left: -320px; /* eliminem el marge negatiu */
+  max-width: 1220px; /* limita la mida de la imatge si vols */
+}
+
+.imagen-tramite {
+  width: 100%;
+  display: block;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 1024px) {
+  .tramites-container-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .imagenTramites {
+    margin-top: 3rem;
+    margin-left: 0;
+    align-self: center;
+  }
+
+  .tramites-container {
+    max-width: 100%;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .tramite-card {
+    padding: 1.5rem 1rem;
+    border-radius: 16px;
+  }
+
+  .tramite-icon-wrapper {
+    width: 70px;
+    height: 70px;
+  }
+
+  .tramite-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .tramite-card h4 {
+    font-size: 1.1rem;
+  }
+
+  .tramite-card p {
+    font-size: 0.8rem;
+  }
+}
+
+
+
+
+
+
+/* =========================
+   WRAPPER DEL FORMULARI + IMATGE
+========================= */
+.tramites-wrapper {
+  top: -200px;
+  display: grid;
+  grid-template-columns: 1fr 700px;
+  align-items: start;
+  column-gap: 3rem;
+}
+
+/* =========================
+   PANEL FUTURISTA FLOTANT
+========================= */
+.tramite-float-panel {
+  
+  position: relative;
+  margin-left: 1060px !important;
+  top: -860px !important;
+  width: 700px;              /* més ample */
+  max-width: 95%;
+  max-height: 77vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: linear-gradient(160deg, #0b1f3f 0%, #050b1c 100%);
+  clip-path: polygon(
+    6% 0%, 94% 0%,
+    100% 10%, 100% 90%,
+    94% 100%, 6% 100%,
+    0% 90%, 0% 12%
+  );
+  border: 2px solid rgba(0, 220, 255, 0.6);
+  box-shadow:
+    0 28px 60px rgba(0,0,0,0.85),
+    0 0 25px rgba(0,220,255,0.8),
+    inset 0 0 25px rgba(0,220,255,0.3);
+  padding: 2rem;
+  border-radius: 0;
+  backdrop-filter: blur(6px);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* Hover futurista */
+.tramite-float-panel:hover {
+  transform: translateY(-6px) scale(1.02);
+}
+
+/* Scroll invisible */
+.tramite-float-panel::-webkit-scrollbar { width: 0; background: transparent; }
+.tramite-float-panel { scrollbar-width: none; -ms-overflow-style: none; }
+
+/* =========================
+   FORMULARI INTERIOR
+========================= */
+.tramite-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 2rem 2.5rem 3rem;
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  position: relative;
+    clip-path: polygon(
+    2% 0%, 98% 0%,
+    100% 10%, 100% 90%,
+    94% 100%, 6% 100%,
+    0% 90%, 0% 12%
+  );
+}
+
+/* Línia interior futurista */
+.tramite-form::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  clip-path: inherit;
+  border: 1.5px solid rgba(0,220,255,0.9);
+  box-shadow:
+    0 28px 60px rgba(0,0,0,0.85),
+    0 0 25px rgba(0,220,255,0.8),
+    inset 0 0 25px rgba(0,220,255,0.3);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* =========================
+   INPUTS FUTURISTES
+========================= */
+.futuristic-input {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  position: relative;
+}
+
+.futuristic-input label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #7deaff;
+  text-shadow: 0 0 4px rgba(0,234,255,0.5);
+}
+
+.futuristic-input input {
+  width: 98%;               /* més ample */
+  padding: 0.8rem 1.2rem;   /* caixa més gran */
+  font-size: 1rem;
+  color: #fff;
+  background: rgba(5,15,40,0.95);
+  border: 1.5px solid rgba(0,220,255,0.5);
+  border-radius: 6px;       /* forma més angular futurista */
+  outline: none;
+  box-shadow:
+    0 0 12px rgba(0,220,255,0.3),
+    inset 0 0 15px rgba(0,220,255,0.2);
+  transition: all 0.3s ease;
+  min-height: 25px;         /* més gran */
+}
+
+.futuristic-input input:focus {
+  border-color: #00f0ff;
+  box-shadow:
+    0 0 18px rgba(0,240,255,0.7),
+    inset 0 0 20px rgba(0,200,255,0.25);
+  background: rgba(5,20,45,0.95);
+}
+
+.futuristic-input input::placeholder {
+  color: rgba(125,234,255,0.5);
+  font-style: italic;
+}
+
+/* =========================
+   BOTÓ FUTURISTA
+========================= */
+.btn-futuristic {
+  width: 98%;   /* més ample */
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: linear-gradient(135deg, #00f0ff, #0066ff);
+  color: #001018;
+  box-shadow: 0 0 28px rgba(0,240,255,0.8);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.btn-futuristic:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 50px rgba(0,240,255,1),
+              0 0 20px rgba(0,200,255,0.6) inset;
+  background: linear-gradient(135deg, #00f8ff, #007fff);
+}
+
+/* =========================
+   HERO IMAGE
+========================= */
+.tramite-form-hero {
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+  border-radius: 12px;
+  border-bottom: 2px solid rgba(0,220,255,0.6);
+  clip-path: polygon(
+    12% 3%, 88% 3%,
+    97% 12%, 97% 88%,
+    88% 97%, 12% 97%,
+    3% 88%, 3% 12%
+  );
+  margin-bottom: 1.5rem;
+}
+
+.tramite-form-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transform: scale(1.05);
+  filter: brightness(1.15) contrast(1.1) saturate(1.25);
+  transition: transform 0.6s ease, filter 0.6s ease;
+}
+
+.tramite-float-panel:hover .tramite-form-hero img {
+  transform: scale(1.12) rotate(-0.5deg);
+  filter: brightness(1.25) contrast(1.2) saturate(1.35);
+}
+
+/* =========================
+   X DE TANCAMENT SIMPLE
+========================= */
+.tramite-close-btn {
+  align-self: flex-end;      /* a la dreta */
+  width: 45px;               /* més gran */
+  height: 45px;
+  font-size: 2rem;           /* molt visible */
+  font-weight: bold;
+  color: #00eaff;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tramite-close-btn:hover {
+  color: #00f8ff;
+  transform: scale(1.2);
+}
+
+
+

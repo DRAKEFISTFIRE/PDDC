@@ -1,0 +1,9 @@
+{
+  "titulo": "Justify Purchase",
+  "subtitulo": "Enter your purchase product code to justify it.",
+  "placeholderCodigo": "Product code",
+  "botonJustificar": "Justify",
+  "compraJustificada": "Purchase successfully justified ✅, you will be informed by email.",
+  "error": "Error",
+  "errorGeneral": "Error justifying the purchase"
+}

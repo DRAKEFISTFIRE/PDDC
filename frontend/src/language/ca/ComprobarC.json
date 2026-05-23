@@ -1,0 +1,10 @@
+{
+  "titulo": "Justificar Compra",
+  "subtitulo": "Introdueix el codi del producte de la teva compra per justificar-la.",
+  "placeholderCodigo": "Codi del producte",
+  "botonJustificar": "Justificar",
+  "compraJustificada": "Compra justificada correctament ✅, se t'informarà per correu electrònic.",
+  "error": "Error",
+  "errorGeneral": "Error en justificar la compra",
+  "compraExitosa": "Comprovació de compra feta correcament"
+}

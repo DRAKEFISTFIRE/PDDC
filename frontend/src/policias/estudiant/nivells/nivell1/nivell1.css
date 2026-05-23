@@ -1,0 +1,494 @@
+.map-circle {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  color: white;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* Nivel desbloqueado */
+.map-circle.desbloqueado {
+  background-color: rgba(0, 123, 255, 0.8);
+}
+
+.map-circle.desbloqueado:hover {
+  background-color: rgba(0, 123, 255, 1);
+}
+
+/* Nivel bloqueado */
+.map-circle.bloqueado {
+  background: rgb(60, 57, 57);
+  cursor: not-allowed;
+}
+
+/* =============================
+   OVERLAY FONDO OSCURO
+============================= */
+
+.nivel1-container {
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  z-index: 1000;
+
+  width: 95%;
+  max-width: 720px;
+
+  max-height: 80vh;
+  overflow-y: auto;
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  backdrop-filter: blur(20px);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(20,30,60,0.85),
+      rgba(0,0,0,0.9)
+    );
+
+  border:
+    1px solid rgba(255,255,255,0.1);
+
+  box-shadow:
+    0 0 40px rgba(0,150,255,0.3),
+    inset 0 0 20px rgba(255,255,255,0.05);
+
+  animation: aparecer 0.4s ease;
+
+}
+
+
+/* scroll gaming */
+
+.nivel1-container::-webkit-scrollbar {
+
+  width: 8px;
+
+}
+
+.nivel1-container::-webkit-scrollbar-track {
+
+  background: transparent;
+
+}
+
+.nivel1-container::-webkit-scrollbar-thumb {
+
+  background: #00c3ff;
+  border-radius: 10px;
+
+}
+
+
+/* animacion entrada */
+
+@keyframes aparecer {
+
+  from {
+
+    opacity:0;
+    transform:
+      translate(-50%, -40%)
+      scale(0.9);
+
+  }
+
+  to {
+
+    opacity:1;
+    transform:
+      translate(-50%, -50%)
+      scale(1);
+
+  }
+
+}
+
+
+/* =============================
+   TITULO
+============================= */
+
+.nivel1-titulo {
+
+  font-size: 28px;
+
+  font-weight: 700;
+
+  margin-bottom: 10px;
+
+  color: #4fc3ff;
+
+  text-shadow:
+    0 0 10px rgba(0,150,255,0.8);
+
+}
+
+
+/* =============================
+   IMAGEN
+============================= */
+
+.nivel1-imagen {
+
+  width: 100%;
+
+  border-radius: 15px;
+
+  margin: 15px 0;
+
+  border:
+    2px solid rgba(0,150,255,0.4);
+
+  transition: 0.3s;
+
+}
+
+.nivel1-imagen:hover {
+
+  transform: scale(1.03);
+
+  box-shadow:
+    0 0 25px rgba(0,150,255,0.6);
+
+}
+
+
+/* =============================
+   DESCRIPCION
+============================= */
+
+.nivel1-descripcion {
+
+  font-size: 16px;
+
+  line-height: 1.5;
+
+  margin-bottom: 20px;
+
+  color: #ddd;
+
+}
+
+
+/* =============================
+   BOTONES VIDEOJUEGO
+============================= */
+
+.nivel1-boton {
+
+  width: 100%;
+
+  margin: 10px 0;
+
+  padding: 18px;
+
+  padding-left: 20px;
+
+  font-size: 17px;
+
+  border-radius: 12px;
+
+  border: 1px solid rgba(255,255,255,0.15);
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0,0,0,0.4),
+      rgba(0,0,0,0.2)
+    );
+
+  color: white;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+
+  text-align: left;
+
+  position: relative;
+
+  overflow: hidden;
+  
+
+}
+
+
+/* flecha selector */
+
+.nivel1-boton::after {
+
+  content: "▶";
+
+  position: absolute;
+
+  left: 10px;
+
+  opacity: 0;
+
+  transition: 0.2s;
+
+}
+
+
+/* hover gaming */
+
+.nivel1-boton:hover {
+
+  padding-left: 40px;
+
+  transform: scale(1.02);
+
+  border: 1px solid #00c3ff;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0,195,255,0.25),
+      rgba(0,0,0,0.2)
+    );
+
+  box-shadow:
+    0 0 15px rgba(0,150,255,0.6);
+
+}
+
+.nivel1-boton:hover::after {
+
+  opacity: 1;
+
+}
+
+
+/* click */
+
+.nivel1-boton:active {
+
+  transform: scale(0.96);
+
+}
+
+
+/* seleccionado */
+
+.seleccionado {
+
+  padding-left: 40px;
+
+  border: 1px solid #00ff88;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0,255,136,0.3),
+      rgba(0,0,0,0.2)
+    );
+
+}
+
+.seleccionado::after {
+
+  opacity: 1;
+  color: #00ff88;
+
+}
+
+
+/* =============================
+   FEEDBACK
+============================= */
+
+.nivel1-feedback {
+
+  margin-top: 15px;
+
+  font-size: 18px;
+
+  font-weight: bold;
+
+  min-height: 30px;
+
+}
+
+.correcto {
+
+  color: #00ff88;
+
+  text-shadow:
+    0 0 10px #00ff88;
+
+}
+
+.incorrecto {
+
+  color: #ff5252;
+
+  text-shadow:
+    0 0 10px #ff0000;
+
+}
+
+
+/* =============================
+   BARRA PROGRESO
+============================= */
+
+.nivel1-barra {
+
+  margin-top: 20px;
+
+  width: 100%;
+
+  height: 12px;
+
+  background:
+    rgba(255,255,255,0.1);
+
+  border-radius: 10px;
+
+  overflow: hidden;
+
+}
+
+.nivel1-progreso {
+
+  height: 100%;
+
+  background:
+    linear-gradient(
+      90deg,
+      #00ff88,
+      #00c3ff
+    );
+
+  transition: 0.4s;
+
+}
+
+
+/* =============================
+   HUD
+============================= */
+
+.hud {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  margin-bottom: 10px;
+
+  font-size: 14px;
+
+  color: #4fc3ff;
+
+}
+
+
+/* =============================
+   VICTORIA
+============================= */
+
+.victoria {
+
+  font-size: 26px;
+
+  color: gold;
+
+  animation: victoria 0.6s;
+
+}
+
+@keyframes victoria {
+
+  0% {
+
+    transform: scale(0);
+
+  }
+
+  100% {
+
+    transform: scale(1);
+
+  }
+
+}
+
+/* =============================
+   BOTON CERRAR MINIMAL AZUL
+============================= */
+
+.nivel1-cerrar {
+
+  position: absolute;
+
+  top: 10px;
+  right: 15px;
+
+  background: none;
+  border: none;
+
+  color: #00c3ff; /* azul */
+
+  font-size: 28px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+  z-index: 4000 !important;
+
+}
+
+
+/* hover */
+
+.nivel1-cerrar:hover {
+
+  color: #4fd9ff;
+
+  transform: scale(1.2);
+
+}
+
+
+/* click */
+
+.nivel1-cerrar:active {
+
+  transform: scale(0.9);
+
+}
+
+.hud-tiempo {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  font-size: 16px;
+  z-index: 1000;
+}
+
+.hud-icono {
+  width: 80px;
+  height: 80px;
+  margin-right: 8px;
+}
+
+.hud-texto {
+  text-shadow: 0 0 5px #00ffc3, 0 0 10px rgba(0, 255, 195, 0.6);
+}

@@ -1,0 +1,36 @@
+{
+  "servicesTitle": "Featured services",
+  "service1Title": "Online procedures",
+  "service1Text": "Complete your procedures from home, without queues or waiting.",
+  "servicesBoton1": "Access Procedures",
+  "servicesBoton2": "Send cases",
+  "optionarrow1": "Access Services",
+  "optionarrow2": "Access other",
+  "service2Title": "Citizen reports",
+  "service2Text": "Report issues in your community and track the status of your request.",
+  "servicesText": "Check out our police services and find out how we can help you.",
+  "service3Title": "Direct contact",
+  "service3Text": "Easily communicate with authorities to resolve questions or inquiries.",
+  "highlightTitle": "We Protect Your City",
+  "highlightText": "News, alerts, and real-time resources to keep the community safe and connected.",
+  "infoTitle": "Relevant information",
+  "infoText": "Here you will find news, updates and important resources for all citizens. Stay informed and actively participate in your community.",
+
+  "sectionBlue_block1_title": "Send Cases",
+  "sectionBlue_block1_text": "Send cases and feel safe! The police will help you, we will protect you!",
+  "sectionBlue_block1_button": "Access",
+
+  "sectionBlue_block2_title": "Explore Your Procedures",
+  "sectionBlue_block2_text": "As a citizen, complete all possible procedures within this application that we help you obtain, trust us!",
+  "sectionBlue_block2_button": "Access",
+
+  "sectionBlue_block3_title": "Shop",
+  "sectionBlue_block3_text": "With the points you have earned, buy different vouchers in the shop for concerts, coffees, or any topic.",
+  "sectionBlue_block3_button": "Access",
+
+  "sectionBlue_block4_title": "Verify Product",
+  "sectionBlue_block4_text": "With your shop product and the attached product code, verify your purchase!",
+  "sectionBlue_block4_button": "Access",
+  "bannerboton": "Look your possibilities"
+
+}

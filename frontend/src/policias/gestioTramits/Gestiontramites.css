@@ -1,0 +1,278 @@
+/* CONTENEDOR PRINCIPAL DETALLE */
+.gciu-col-detalle {
+  height: 100vh;
+  overflow-y: auto;
+}
+
+/* ── Botones de acción del trámite ── */
+.tramite-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.tramite-btn {
+  padding: 5px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background 0.2s, border-color 0.2s, transform 0.15s;
+  white-space: nowrap;
+}
+.tramite-btn:hover { transform: translateY(-1px); }
+
+.tramite-btn.edit {
+  color: var(--cyan);
+  background: var(--cyan-ghost);
+  border-color: rgba(56,232,255,0.35);
+}
+.tramite-btn.edit:hover { background: var(--cyan-faint); border-color: var(--cyan-dim); }
+
+.tramite-btn.pendent {
+  color: var(--gold);
+  background: rgba(255,201,77,0.08);
+  border-color: rgba(255,201,77,0.3);
+}
+.tramite-btn.pendent:hover { background: rgba(255,201,77,0.15); border-color: rgba(255,201,77,0.5); }
+
+.tramite-btn.aprovat {
+  color: var(--green);
+  background: rgba(0,221,136,0.08);
+  border-color: rgba(0,221,136,0.3);
+}
+.tramite-btn.aprovat:hover { background: rgba(0,221,136,0.15); border-color: rgba(0,221,136,0.5); }
+
+.tramite-btn.rebutjat {
+  color: var(--red);
+  background: rgba(255,68,102,0.08);
+  border-color: rgba(255,68,102,0.3);
+}
+.tramite-btn.rebutjat:hover { background: rgba(255,68,102,0.15); border-color: rgba(255,68,102,0.5); }
+
+.tramite-btn.delete {
+  color: var(--text-muted);
+  background: transparent;
+  border-color: var(--border);
+}
+.tramite-btn.delete:hover { color: var(--red); background: rgba(255,68,102,0.1); border-color: rgba(255,68,102,0.35); }
+
+/* ── Modal edición trámite ── */
+.tramite-modal-overlay {
+  top: 70px !important;
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  background: rgba(7,12,24,0.88);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fade-in 0.25s ease both;
+}
+
+.tramite-modal {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  width: 580px;
+  max-width: 95vw;
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  animation: fade-in-up 0.3s ease both;
+  box-shadow: 0 24px 64px rgba(0,0,0,0.7);
+}
+.tramite-modal::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 8%; right: 8%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--cyan-dim), transparent);
+}
+
+.tramite-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.4rem 1.6rem;
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+.tramite-modal-header h3 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--cyan);
+  opacity: 0.9;
+}
+.tramite-modal-close {
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  background: var(--bg-deep);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 18px;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: background 0.2s, color 0.2s;
+}
+.tramite-modal-close:hover { background: rgba(255,68,102,0.15); color: var(--red); border-color: rgba(255,68,102,0.4); }
+
+.tramite-modal-body {
+  padding: 1.4rem 1.6rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+.tramite-modal-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.tramite-modal-field label {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.tramite-modal-field input[type="text"],
+.tramite-modal-field input[type="date"],
+.tramite-modal-field input[type="number"],
+.tramite-modal-field textarea,
+.tramite-modal-field select {
+  background: var(--bg-deep);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  padding: 10px 14px;
+  font-size: 13px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.tramite-modal-field input:focus,
+.tramite-modal-field textarea:focus,
+.tramite-modal-field select:focus {
+  border-color: var(--border-hover);
+  box-shadow: 0 0 0 3px rgba(56,232,255,0.07);
+}
+.tramite-modal-field textarea {
+  resize: vertical;
+  min-height: 80px;
+  line-height: 1.6;
+}
+.tramite-modal-field select {
+  appearance: none;
+  cursor: pointer;
+}
+.tramite-modal-field input[type="checkbox"] {
+  width: 18px; height: 18px;
+  accent-color: var(--cyan);
+  cursor: pointer;
+}
+
+.tramite-modal-footer {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  padding: 1rem 1.6rem 1.4rem;
+  border-top: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+/* ── Detalle con scroll ── */
+.gciu-col-detalle {
+  overflow-y: auto !important;
+}
+
+/* ── Tab trámites scrollable ── */
+.gciu-tab-tramites {
+  padding: 1.4rem 1.8rem;
+  overflow-y: visible;
+}
+
+.tramites-contenido {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 2rem;
+}
+
+/* ── Sub-tabs fijos arriba ── */
+.tramites-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding: 1rem 1.8rem 0;
+  background: var(--bg-base);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.8rem;
+}
+
+.tramite-tab {
+  padding: 6px 14px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+.tramite-tab:hover {
+  color: var(--text-secondary);
+  border-color: var(--border-hover);
+}
+.tramite-tab.active {
+  color: var(--cyan);
+  background: var(--cyan-ghost);
+  border-color: rgba(56,232,255,0.4);
+}
+
+/* ── Campos en 1 columna si el trámite es grande ── */
+@media (min-width: 1px) {
+  .tramite-campos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ── Tarjeta sin altura máxima ── */
+.tramite-card {
+  height: auto !important;
+  max-height: none !important;
+}
+
+/* ── El header del detalle no se mueve ── */
+.gciu-detalle-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--bg-card);
+}
+
+.gciu-detalle-tabs {
+  position: sticky;
+  top: 0;
+  z-index: 19;
+}

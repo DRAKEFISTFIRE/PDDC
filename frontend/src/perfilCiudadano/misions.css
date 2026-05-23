@@ -1,0 +1,171 @@
+/* ===== MISIONS DINS PERFIL ===== */
+.missions-container {
+  margin-top: 40px;
+}
+
+.missions-toggle {
+  width: 100%;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: #fff;
+  border: none;
+  padding: 14px 18px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 6px 18px rgba(0,191,255,0.35);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.missions-toggle:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,191,255,0.5);
+}
+
+.perfil-missions.inside {
+  margin-top: 18px;
+  width: 100%;
+  height: auto;
+  box-shadow: none;
+}
+
+.perfil-missions h3 {
+  text-align: center;
+  font-size: 1.25rem;
+  margin-bottom: 15px;
+  color: #60a5fa; /* blau clar */
+}
+
+.perfil-missions ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.perfil-missions li {
+  border: 2px solid #00bfff;
+  background: rgba(0,0,25,0.6);
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column; /* vertical per barra i botó */
+  justify-content: space-between;
+  font-weight: 500;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.perfil-missions li.completed {
+  border-color: #60a5fa !important; /* blau clar quan completada */
+  color: #60a5fa;
+  font-weight: 600;
+}
+
+.mission-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.mission-info span {
+  font-size: 1rem;
+}
+
+.mission-info small {
+  font-size: 0.85rem;
+  color: #c0c0c0;
+}
+
+.progress-bar-bg {
+  width: 100%;
+  height: 12px;
+  background: rgba(0,0,25,0.3);
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+  border-radius: 6px;
+  transition: width 0.5s ease;
+}
+
+/* Botó per completar missió */
+.missions-container button.btn-police {
+  background: #00bfff;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.missions-container button.btn-police:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,191,255,0.5);
+}
+/* ===== BOTÓ DESPLEGABLE DE MISSIONS ===== */
+.missions-toggle {
+  grid-column: 1 / -1;
+  margin-top: 1rem;
+  padding: 0.8rem 1.5rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--color-primary);
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.missions-toggle::before {
+  grid-column: 1 / -1;
+  margin-top: 1rem;
+  padding: 0.8rem 1.5rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--color-primary);
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.missions-toggle:hover::before {
+  transform: rotate(45deg) scale(1);
+}
+
+.missions-toggle span {
+  display: inline-block;
+  margin-left: 10px;
+  transition: transform 0.3s ease;
+}
+
+.missions-toggle.active span {
+  transform: rotate(180deg);
+}
+
+.missions-toggle:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,191,255,0.5);
+}
+
+.perfil-missions.inside {
+  max-height: none !important;
+  overflow: visible !important;
+  transition: none !important;
+}
+
+
+.perfil-missions.inside.show {
+  max-height: 1000px; /* suficient per contenir totes les missions */
+}

@@ -1,0 +1,617 @@
+/* RESET BÀSIC I CENTRAT */
+html, body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #ffffff;
+  background: 
+    radial-gradient(circle at center, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.95) 100%),
+    #2491ff; /* azul fondo con sombra negra intensa */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CONTENIDOR PRINCIPAL */
+.container {
+  margin-left: 610px;
+  margin-top: 50px;
+  max-width: 600px;
+  width: 100%;
+  background: linear-gradient(145deg, #000000, #0a0a0a); /* efecto moderno sutil */
+  padding: 40px 30px;
+  border-radius: 20px;
+  border: 2px solid #00bfff; /* border azul cel */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-height: 500px;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.8), 0 0 10px rgba(0, 191, 255, 0.3);
+  transition: all 0.4s ease;
+}
+
+/* LOGO */
+.logo {
+  width: 500px;
+  margin-left: 50px !important;
+  height: auto;
+  margin-bottom: 30px;
+  object-fit: contain;
+  filter: brightness(1.3);
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+/* TÍTOL */
+h1 {
+  margin-bottom: 25px;
+  color: #ffffff;
+  font-size: 2.2rem;
+  font-weight: 800;
+  text-shadow: 0 0 10px rgba(0, 191, 255, 0.6);
+}
+
+/* ETIQUETA DE ROL */
+.role-label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* SELECT DE ROL */
+.role-select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  border: 2px solid #00bfff;
+  font-size: 0.95rem;
+  background: #00bfff;
+  color: #000000;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.role-select:focus {
+  border-color: #0099e6;
+  box-shadow: 0 0 12px rgba(0, 191, 255, 0.6);
+  outline: none;
+}
+
+/* Opciones del select */
+.role-select option {
+  color: #000000; /* texto negro fuerte */
+  background-color: #00bfff; /* mismo fondo que el select */
+  font-weight: 700; /* más fuerte cuando se despliega */
+  font-size: 0.95rem; /* tamaño consistente con el select */
+}
+
+
+
+/* INPUTS Y TEXTAREA */
+.form input,
+.form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #ffffff;
+  font-size: 14px;
+  background: 
+    radial-gradient(circle at center, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.95) 100%),
+    #2491ff !important; /* azul fondo con sombra negra intensa */  color: #ffffff;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.form input::placeholder,
+.form textarea::placeholder {
+  color: #cccccc;
+}
+
+.form input:focus,
+.form textarea:focus {
+  border-color: #0b5ed7;
+  box-shadow: 0 0 12px rgba(11, 94, 215, 0.6);
+  outline: none;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* BOTÓN CIUTADÀ */
+.btn {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #0b5ed7, #084bb5);
+  color: #ffffff;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #084bb5, #0b5ed7);
+  transform: translateY(-3px) scale(1.02);
+}
+
+/* BOTÓN POLICIA */
+.btn-police {
+  background: #0a1f44;
+  color: #ffffff;
+  border: 2px solid #00bfff;
+  border-radius: 10px;
+  padding: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.3);
+}
+
+.btn-police:hover {
+  background: #0b5ed7;
+  transform: translateY(-3px) scale(1.02);
+}
+
+/* FORMULARI AMB TRANSICIÓ */
+.form {
+  transition: all 0.3s ease;
+}
+/* FORMULARIO MEJORADO */
+.enhanced-form {
+  background: 
+    radial-gradient(circle at center, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.95) 100%),
+    #2491ff !important;  padding: 30px;
+  border-radius: 20px;
+  transition: all 0.4s ease;
+  border: 2px solid #00bfff; /* borde azul cel */
+  position: relative; /* agrega esto */
+
+}
+
+/* Títulos del formulario */
+.form-title {
+  margin-bottom: 20px;
+  color: #00bfff; /* azul cel */
+  text-shadow: 0 0 12px rgba(0, 191, 255, 0.5); /* glow sutil */
+  font-weight: 800;
+  font-size: 1.6rem;
+}
+
+/* INPUTS Y TEXTAREA */
+.form input,
+.form textarea {
+  width: 95%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #00bfff; /* borde azul cel */
+  font-size: 14px;
+ background: 
+    radial-gradient(circle at center, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.95) 100%),
+    #2491ff !important; /* azul fondo con sombra negra intensa */  color: #ffffff;
+  font-weight: 500;
+    color: #ffffff;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.form input:focus,
+.form textarea:focus {
+  border-color: #00bfff;
+  box-shadow: 0 0 12px rgba(0, 191, 255, 0.6); /* glow azul al focus */
+  outline: none;
+}
+/* Todos los inputs de la forma */
+.form input[type="text"],
+.form input[type="password"] {
+  width: 100%;           /* mismo ancho completo */
+  box-sizing: border-box; /* incluye padding y border en el width */
+}
+
+/* Ajuste especial para password-wrapper para que encaje el botón */
+.password-wrapper input {
+  width: 100%;
+  padding-right: 50px; /* espacio para el botón ojo */
+  box-sizing: border-box;
+}
+
+/* BOTÓN CIUTADÀ */
+.btn {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #00bfff, #0099e6); /* degradado azul cel más intenso */
+  color: #ffffff;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4), 0 0 8px rgba(0, 191, 255, 0.5); /* glow azul */
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #0099e6, #00bfff);
+  transform: translateY(-3px) scale(1.02);
+}
+
+/* BOTÓN POLICIA */
+.btn-police {
+  background: #0b2a70; /* azul oscuro */
+  color: #ffffff;
+  border: 2px solid #00bfff; /* borde azul cel */
+  border-radius: 10px;
+  padding: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.3), 0 0 8px rgba(0, 191, 255, 0.3);
+}
+
+.btn-police:hover {
+  background: #00bfff; /* azul cel al hover */
+  color: #000000; /* texto oscuro al hover */
+  transform: translateY(-3px) scale(1.02);
+}
+
+.password-wrapper {
+  position: relative;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding-right: 50px; /* más espacio para que el botón encaje */
+  box-sizing: border-box;
+}
+
+.show-password-btn {
+  position: absolute;
+  right: 5px; /* pegado al borde derecho */
+  top: 50%;
+  transform: translateY(-50%);
+  height: auto; /* que tome solo lo que ocupa el contenido */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 0; /* sin bordes redondeados */
+  padding: 0; /* sin padding extra */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: -5px !important;
+  margin-right: 5px !important;
+}
+
+.show-password-btn svg {
+  width: 20px;  /* tamaño pequeño */
+  height: 20px;
+  fill: #00bfff; /* color azul cel */
+  transition: all 0.3s ease;
+}
+
+.show-password-btn:hover svg {
+  transform: scale(1.1);
+}
+
+
+.show-password-btn:hover svg {
+  transform: scale(1.1);
+}
+.close-form-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;       /* sin fondo */
+  border: none;           /* sin borde */
+  padding: 0;             /* sin padding extra */
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.close-form-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: #00bfff;         /* azul cel */
+  transition: transform 0.2s ease;
+}
+
+.close-form-btn:hover svg {
+  transform: scale(1.2); /* efecto pequeño al pasar el ratón */
+}
+.rank-select-wrapper {
+  margin: 15px 0;
+  text-align: left;
+}
+
+.rank-select-police {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 2px solid #00bfff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #ffffff;
+  text-shadow: 0 0 5px rgba(0, 191, 255, 0.4);
+  box-shadow: 0 0 8px rgba(0, 191, 255, 0.2);
+  transition: all 0.3s ease;
+  appearance: none;
+  cursor: pointer;
+}
+
+.rank-select-police:focus {
+  border-color: #00bfff;
+  box-shadow: 0 0 12px rgba(0, 191, 255, 0.6);
+  outline: none;
+  transform: scale(1.01);
+}
+
+.rank-select-police option {
+  background: #001a33;
+  color: #ffffff;
+  font-weight: 700;
+  padding: 8px;
+}
+.btn-police {
+  background: #00bfff; /* Blau cel */
+  color: #000000;       /* Texto negro */
+  border: 2px solid #00bfff;
+  border-radius: 10px;
+  padding: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.3), 0 0 8px rgba(0, 191, 255, 0.3);
+}
+
+.btn-police:hover {
+  background: #0099e6; /* Azul más oscuro al hover */
+  color: #ffffff;
+  transform: translateY(-3px) scale(1.02);
+}
+.btn-secondary {
+  margin-top: 10px !important;
+}
+
+/* PER MOBIL */
+
+/* MEDIA QUERY PARA MÓVIL */
+@media (max-width: 768px) {
+  html, body {
+    justify-content: flex-start; /* permite algo de margen superior */
+    padding-top: 20px;           /* distancia desde arriba */
+  }
+
+  .container {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;       /* un poco más abajo del top */
+    width: 90%;             /* ocupa casi todo el ancho de pantalla */
+    max-width: 400px;       /* ancho máximo para móviles */
+    min-height: auto;       /* ajustar altura según contenido */
+    padding: 30px 20px;     /* menos padding para pantallas pequeñas */
+  }
+
+  .logo {
+    width: 90%;             /* se adapta al ancho del container */
+    margin-left: 28px !important; /* elimina margen fijo */
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-size: 1.8rem;      /* título más pequeño en móviles */
+  }
+
+  .form input,
+  .form textarea,
+  .role-select,
+  .rank-select-police {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+
+  .btn,
+  .btn-police {
+    font-size: 0.95rem;
+    padding: 12px;
+  }
+}
+/* TABLET*/
+@media (min-width: 800px) and (max-width: 1024px) {
+  .container {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 40px;
+    width: 80%;
+    max-width: 500px;
+    padding: 35px 25px;
+  }
+
+  .logo {
+    width: 80%;
+    margin-left: 0 !important;
+    margin-bottom: 25px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  .form input,
+  .form textarea,
+  .role-select,
+  .rank-select-police {
+    font-size: 0.92rem;
+    padding: 12px;
+  }
+
+  .btn,
+  .btn-police {
+    font-size: 0.98rem;
+    padding: 14px;
+  }
+}
+@media (min-width: 900px) and (max-width: 1024px) {
+  .container {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 40px;
+    width: 80%;
+    max-width: 500px;
+    padding: 35px 25px;
+  }
+
+  .logo {
+    width: 80%;
+    margin-left: 0 !important;
+    margin-bottom: 25px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  .form input,
+  .form textarea,
+  .role-select,
+  .rank-select-police {
+    font-size: 0.92rem;
+    padding: 12px;
+  }
+
+  .btn,
+  .btn-police {
+    font-size: 0.98rem;
+    padding: 14px;
+  }
+}
+.preview-img {
+  max-width: 150px;   /* amplada màxima */
+  max-height: 150px;  /* alçada màxima */
+  object-fit: cover;  /* manté proporcions i retalla si cal */
+  border-radius: 10px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+}
+
+.container {
+  margin: 50px auto;   /* Centrat automàticament */
+  width: 90%;          /* ocupa gairebé tot l'ample disponible */
+  max-width: 600px;    /* límit per pantalles grans */
+  background: linear-gradient(145deg, #000000, #0a0a0a);
+  padding: 40px 30px;
+  border-radius: 20px;
+  border: 2px solid #00bfff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-height: 500px;
+  max-height: 80vh;
+  overflow-y: auto;
+  transition: all 0.4s ease;
+}
+/* Gradient uniforme para todos los inputs, textarea y selects dentro de formularios */
+.enhanced-form input,
+.enhanced-form textarea,
+.enhanced-form select,
+.form-input {
+  background: 
+    radial-gradient(circle at center, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.95) 100%),
+    #2491ff !important; /* azul fondo con sombra negra intensa */
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.enhanced-form input:focus,
+.enhanced-form textarea:focus,
+.enhanced-form select:focus,
+.form-input:focus {
+  border-color: #00bfff;
+  box-shadow: 0 0 12px rgba(0, 191, 255, 0.6);
+  outline: none;
+}
+
+/* Wrapper del checkbox */
+.checkbox-wrapper {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+/* Checkbox real amagat */
+.checkbox-wrapper input[type="checkbox"] {
+  display: none;
+}
+
+/* Personalització del label */
+.checkbox-wrapper label {
+  position: relative;
+  padding-left: 30px;
+  font-size: 1rem;
+  user-select: none;
+  color: #ffffff;
+}
+
+/* Quadradet personalitzat */
+.checkbox-wrapper label::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  border: 2px solid #00bfff;
+  border-radius: 5px;
+  background: linear-gradient(145deg, #00bfff, #00bfff);
+  transition: all 0.3s ease;
+}
+
+/* Marca del checkbox */
+.checkbox-wrapper input[type="checkbox"]:checked + label::after {
+  content: "✔";
+  position: absolute;
+  left: 2px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: #000000;
+}
+/* Unificar fondo de TODOS los inputs, textarea y selects */
+input,
+textarea,
+select {
+  background: 
+    radial-gradient(circle at center, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.95) 100%),
+    #2491ff !important;
+  color: #ffffff !important;
+  font-weight: 500;
+  border: 1px solid #00bfff !important;
+}

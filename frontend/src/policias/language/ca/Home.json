@@ -1,0 +1,19 @@
+{
+    "bannerboton": "Fixar hora de treball",
+    "rankingTitle": "TOP 10 POLICIES",
+    "rankingEmpty": "No hi ha dades",
+
+    "shiftTitleStart": "INICIAR TORN",
+    "shiftTitleEnd": "FINALITZAR TORN",
+    "shiftSubtitle": "Sistema de control de servei actiu",
+
+    "badgePlaceholder": "Codi de placa",
+
+    "startShift": "▶ INICIAR SERVEI",
+    "endShift": "⏹ FINALITZAR SERVEI",
+
+    "level": "Nivell",
+    "cases": "casos resolts",
+    "streak": "Ratxa",
+    "points": "punts"
+}

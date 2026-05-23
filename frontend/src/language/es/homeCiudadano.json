@@ -1,0 +1,36 @@
+{
+  "servicesTitle": "Servicios destacados",
+  "service1Title": "Trámites en línea",
+  "service1Text": "Realiza tus trámites desde casa, sin colas ni esperas.",
+  "servicesBoton1": "Acceder a los trámites",
+  "servicesBoton2": "Enviar casos",
+  "optionarrow1": "Acceder a Servicios",
+  "optionarrow2": "Acceder a otra cosa",
+  "service2Title": "Avisos ciudadanos",
+  "service2Text": "Informa de incidencias en tu comunidad y sigue el estado de la solicitud.",
+  "servicesText": "Observa nuestros servicios policiales e infórmate en qué te podemos ayudar.",
+  "service3Title": "Contacto directo",
+  "service3Text": "Comunícate fácilmente con las autoridades para resolver dudas o consultas.",
+  "highlightTitle": "Protegemos tu ciudad",
+  "highlightText": "Noticias, alertas y recursos en tiempo real para mantener la comunidad segura y conectada.",
+  "infoTitle": "Información relevante",
+  "infoText": "Aquí encontrarás noticias, actualizaciones y recursos importantes para todos los ciudadanos. Mantente informado y participa activamente en tu comunidad.",
+
+  "sectionBlue_block1_title": "Enviar Casos",
+  "sectionBlue_block1_text": "Envía casos y siéntete seguro. ¡Los policías te ayudarán, nosotros te protegeremos!",
+  "sectionBlue_block1_button": "Acceder",
+
+  "sectionBlue_block2_title": "Explora tus trámites",
+  "sectionBlue_block2_text": "Como ciudadano, realiza todos los trámites posibles dentro de esta aplicación que te ayudamos a obtener, confía en nosotros.",
+  "sectionBlue_block2_button": "Acceder",
+
+  "sectionBlue_block3_title": "Tienda",
+  "sectionBlue_block3_text": "Con los puntos que has obtenido, compra diferentes vales en la tienda para conciertos, cafés o cualquier cosa que quieras.",
+  "sectionBlue_block3_button": "Acceder",
+
+  "sectionBlue_block4_title": "Comprobar Producto",
+  "sectionBlue_block4_text": "Con tu producto de la tienda y el código de producto adjunto, ¡verifica tu compra!",
+  "sectionBlue_block4_button": "Acceder",
+  "bannerboton": "Observa tus posibilidades"
+
+}

@@ -1,0 +1,519 @@
+/* ========================= */
+/* CONTENEDOR GENERAL NIVEL 4 */
+/* ========================= */
+
+.nivel4-container {
+  margin-top: 6px;
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background-image: url("/images/fondoNivel4.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+
+  z-index: 1200;
+
+  font-family: 'Arial', sans-serif;
+}
+
+/* Overlay oscuro */
+
+.nivel4-container::before {
+
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: rgba(0,0,0,0.45);
+
+  z-index: 0;
+
+}
+
+/* Todo encima */
+
+.nivel4-container > * {
+
+  position: relative;
+
+  z-index: 1;
+
+}
+
+
+/* ========================= */
+/* BRIEFING */
+/* ========================= */
+
+.nivel4-briefing {
+
+  max-width: 700px;
+
+  text-align: center;
+
+}
+
+.nivel4-briefing p {
+
+  margin-bottom: 20px;
+
+  line-height: 1.6;
+
+}
+
+
+/* ========================= */
+/* ESCENA CADAVER */
+/* ========================= */
+
+.nivel4-cadaver {
+
+  text-align: center;
+
+  max-width: 800px;
+
+}
+
+.nivel4-imagen {
+
+  width: 100%;
+
+  max-width: 500px;
+
+  border-radius: 12px;
+
+  margin: 20px 0;
+
+  border: 2px solid #ffffff33;
+
+}
+
+
+/* ========================= */
+/* ESCENA CRIMEN */
+/* ========================= */
+
+.nivel4-escena {
+
+  position: relative;
+
+  max-width: 900px;
+
+  text-align: center;
+
+}
+
+.nivel4-escena-img {
+
+  width: 100%;
+
+  border-radius: 12px;
+
+}
+
+/* Lucecitas pistas */
+
+.pista-luz {
+
+  position: absolute;
+
+  width: 10px;
+
+  height: 10px;
+
+  border-radius: 50%;
+
+  background-color: #ffea00;
+
+  cursor: pointer;
+
+  box-shadow: 0 0 10px #ffea00, 0 0 15px #ffea00;
+
+  transition: transform 0.2s;
+
+}
+
+.pista-luz:hover {
+
+  transform: scale(1.5);
+
+}
+
+
+/* ========================= */
+/* MODAL PISTA */
+/* ========================= */
+
+.pista-modal {
+
+  position: fixed;
+
+  top: 0;
+  left: 0;
+
+  width: 100vw;
+  height: 100vh;
+
+  background: rgba(0,0,0,0.8);
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  z-index: 2000;
+
+}
+
+.pista-modal img {
+
+  max-width: 70%;
+
+  border-radius: 10px;
+
+  margin-bottom: 15px;
+
+}
+
+.pista-modal p {
+
+  max-width: 600px;
+
+  text-align: center;
+
+  font-size: 18px;
+
+}
+
+
+/* ========================= */
+/* REGISTRO SOSPECHOSOS */
+/* ========================= */
+
+.nivel4-registro {
+
+  text-align: center;
+
+}
+
+.personas-grid {
+
+  display: flex;
+
+  gap: 40px;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+}
+
+.persona-card {
+
+  cursor: pointer;
+
+  text-align: center;
+
+  transition: transform 0.2s, box-shadow 0.2s;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+
+  background: linear-gradient(145deg, #001f4d, #0a0a23);
+
+  padding: 10px;
+
+}
+
+.persona-card:hover {
+
+  transform: translateY(-5px);
+
+  box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+
+}
+
+.persona-card img {
+
+  width: 150px;
+
+  border-radius: 10px;
+
+  border: 2px solid #ffffff88;
+
+}
+
+.persona-card.completado {
+
+  opacity: 0.4;
+
+}
+
+
+/* ========================= */
+/* ENTREVISTA */
+/* ========================= */
+
+.nivel4-entrevista {
+
+  display: flex;
+
+  gap: 20px;
+
+  padding: 25px;
+
+  background: linear-gradient(145deg, #001f4d, #0a0a23);
+
+  border-radius: 15px;
+
+  width: 80%;
+
+  max-width: 900px;
+
+}
+
+.entrevista-foto {
+
+  flex: 0 0 150px;
+
+  text-align: center;
+
+}
+
+.entrevista-foto img {
+
+  width: 120px;
+
+  height: 120px;
+
+  border-radius: 50%;
+
+  border: 3px solid #00aaff;
+
+}
+
+.entrevista-contenido {
+
+  flex: 1;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+
+}
+
+
+/* BOTONES PREGUNTAS */
+
+.pregunta-boton {
+
+  padding: 12px 15px;
+
+  background: linear-gradient(135deg, #004a99, #001f4d);
+
+  color: white;
+
+  border: none;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  text-align: left;
+
+  font-weight: bold;
+
+  transition: background 0.3s, transform 0.2s;
+
+}
+
+.pregunta-boton:hover {
+
+  background: linear-gradient(135deg, #0066cc, #003366);
+
+  transform: translateX(5px);
+
+}
+
+
+/* RESPUESTA NPC */
+
+.respuesta-ciudadano {
+
+  margin-top: 10px;
+
+  padding: 12px;
+
+  background: linear-gradient(135deg, #003366, #004a99);
+
+  border-left: 4px solid #00aaff;
+
+  border-radius: 8px;
+
+  font-weight: bold;
+
+}
+
+
+/* ========================= */
+/* OVERLAY CULPABLE */
+/* ========================= */
+
+.culpable-overlay {
+
+  position: fixed;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0,0,0,0.85);
+
+  backdrop-filter: blur(4px);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  z-index: 3000;
+
+}
+
+.culpables-grid {
+
+  display: flex;
+
+  gap: 40px;
+
+  justify-content: center;
+
+}
+
+.culpable-card {
+
+  width: 180px;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+}
+
+.culpable-card img {
+
+  width: 100%;
+
+  border-radius: 12px;
+
+  border: 3px solid transparent;
+
+}
+
+.culpable-card:hover {
+
+  transform: translateY(-10px) scale(1.05);
+
+}
+
+.culpable-card:hover img {
+
+  border-color: #ffea00;
+
+  box-shadow: 0 0 20px #ffea00;
+
+}
+
+
+/* ========================= */
+/* RESULTADO FINAL */
+/* ========================= */
+
+.resultado-final {
+
+  position: fixed;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0,0,0,0.9);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  z-index: 4000;
+
+}
+
+.resultado-final h2 {
+
+  font-size: 32px;
+
+}
+
+.resultado-correcto {
+
+  color: #00ff88;
+
+  text-shadow: 0 0 20px #00ff88;
+
+}
+
+.resultado-incorrecto {
+
+  color: #ff4444;
+
+  text-shadow: 0 0 20px #ff4444;
+
+}
+
+.nivel4-cerrar {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+
+  font-size: 30px;
+  background: transparent;
+  border: none;
+  color: #00c3ff; /* azul */
+  cursor: pointer;
+
+  z-index: 2000;
+}
+
+
+.nivel4-cerrar:hover {
+
+  color: #4fd9ff;
+
+  transform: scale(1.2);
+
+}
+

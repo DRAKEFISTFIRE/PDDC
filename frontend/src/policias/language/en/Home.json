@@ -1,0 +1,19 @@
+{
+    "bannerboton": "Set working hours",
+    "rankingTitle": "TOP 10 OFFICERS",
+    "rankingEmpty": "No data available",
+
+    "shiftTitleStart": "START SHIFT",
+    "shiftTitleEnd": "END SHIFT",
+    "shiftSubtitle": "Active duty control system",
+
+    "badgePlaceholder": "Badge code",
+
+    "startShift": "▶ START SHIFT",
+    "endShift": "⏹ END SHIFT",
+
+    "level": "Level",
+    "cases": "cases solved",
+    "streak": "Streak",
+    "points": "points"
+}

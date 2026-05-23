@@ -1,0 +1,106 @@
+.cookies-manager {
+  position: fixed;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%) translateY(100%);
+  width: 90%;
+  max-width: 1000px;
+  background-color: rgba(0, 0, 25, 0.95);
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  z-index: 2000;
+  padding: 1.5rem 2rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+  border-radius: 16px;
+  opacity: 0;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+/* Animación de entrada */
+.cookies-manager.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+
+.banner-content p {
+  margin: 0 0 1rem 0;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+.banner-buttons, .preferences-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+
+.btn {
+  background-color: #00bfff;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 191, 255, 0.4);
+  transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+
+.btn:hover {
+  background-color: rgba(0, 191, 255, 0.85);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 191, 255, 0.5);
+}
+
+.btn-police {
+  background-color: transparent;
+  border: 2px solid #00bfff;
+  color: #00bfff;
+  padding: 0.7rem 1.5rem;
+  border-radius: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-police:hover {
+  background-color: #00bfff;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Preferencias */
+.preferences-content h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+  color: #00bfff;
+}
+
+.preference-option {
+  margin-bottom: 0.8rem;
+  font-size: 1rem;
+}
+
+.preference-option input {
+  margin-right: 0.5rem;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cookies-manager {
+    width: 95%;
+    padding: 1rem 1.5rem;
+  }
+  .banner-buttons, .preferences-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .btn, .btn-police {
+    width: 100%;
+  }
+}
